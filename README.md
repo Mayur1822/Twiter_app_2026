@@ -3,6 +3,7 @@
 
 - It's developed around CRUD operations of Tweets Module only for practicing purpose
 - I have read,updated And deleted Tweets using ID
+- I have also done the API Versoning by dividing api route in v1 and v2 routes
 ## Tech Stack
 - **RunTime & Framework** : Node.js,Express.js
 - **Database & ODM** :  MongoDB,Mongoose
@@ -13,7 +14,7 @@
 ## Architecture
 - I divided logic of This API into multiple layers like(Routes,Validator,Controller,Service,Repository)to separately handle the HTTP request & response ,business logic and database operations
 - The typical flow of this API is
-`Routes->Validator(Zod Validator)->Controller->Service->Repository->Mongoose Model->Database`
+`Routes(v1/v2)->Validator(Zod Validator)->Controller->Service->Repository->Mongoose Model->Database`
 
 ## The Reason Behind Choosing Layered Architecture:
 - Instead of writing everything in controller. I write business logic in Service layer and Database operations in Repository layer so controller remains light and it only  handles HTTP Request & Response. 
