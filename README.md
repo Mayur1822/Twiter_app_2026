@@ -27,6 +27,7 @@
 which apply constraint like Request Body must be an object it must include body field which must accept value as a string and string must be 1 to 200 character long
 
 - **Image Upload** : Uploaded image to cloudinary Using Cloudinary+Multer
+- **Centralized Response** : created responses.js file in utils folder and defined success response and error response function in it and used that responses in all the files (mostly in controller files) that can send error aur success response to client and it gives consistent API responses for all end points 
 
 ## Getting Started
 
